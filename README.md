@@ -229,7 +229,7 @@ Covers:
 
 ---
 
-## Deployment — `cyprus.logicboxlab.com` (GitHub Pages)
+## Deployment — `cyprus-events.logicboxlab.com` (GitHub Pages)
 
 This repo ships a pre-wired static deployment to GitHub Pages under a custom subdomain.
 
@@ -248,8 +248,8 @@ The frontend can run in two modes:
 
 1. Push this repo to GitHub (e.g. `https://github.com/<user>/cyprus-happenings`).
 2. Repository → **Settings → Pages** → set **Source** to **GitHub Actions**.
-3. DNS for `logicboxlab.com`: add a `CNAME` record `cyprus → <user>.github.io`.
-4. Pages → **Custom domain**: confirm `cyprus.logicboxlab.com` and enable **Enforce HTTPS**.
+3. DNS for `logicboxlab.com`: add a `CNAME` record `cyprus-events → atulshivade.github.io`.
+4. Pages → **Custom domain**: confirm `cyprus-events.logicboxlab.com` and enable **Enforce HTTPS**.
 
 The bundled `client/public/CNAME` already declares the subdomain, and the workflow at `.github/workflows/deploy-pages.yml` builds and publishes on every push to `main`.
 
