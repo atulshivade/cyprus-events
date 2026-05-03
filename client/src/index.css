@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    @apply font-sans text-cyprus-ink;
+  }
+  h1, h2, h3 {
+    @apply font-display;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-cyprus-deepsea px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-cyprus-sea focus:outline-none focus:ring-2 focus:ring-cyprus-sea focus:ring-offset-2;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-cyprus-deepsea/20 bg-white/80 px-4 py-2 text-sm font-medium text-cyprus-deepsea transition hover:bg-white;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full bg-white/90 px-3 py-1 text-xs font-medium text-cyprus-deepsea ring-1 ring-cyprus-deepsea/10;
+  }
+  .input-base {
+    @apply w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 text-sm shadow-sm focus:border-cyprus-sea focus:outline-none focus:ring-2 focus:ring-cyprus-sea/30;
+  }
+}
+
+.scroll-fade-mask {
+  mask-image: linear-gradient(to right, transparent, #000 24px, #000 calc(100% - 24px), transparent);
+}
