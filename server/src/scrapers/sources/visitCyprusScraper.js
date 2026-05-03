@@ -33,7 +33,7 @@ async function scrape({ maxItems = 20 } = {}) {
 
     const page = await browser.newPage();
     await page.setUserAgent(
-      'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 CyprusHappeningsBot/1.0'
+      'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36 CyprusEventsBot/1.0'
     );
     await page.setDefaultNavigationTimeout(30000);
 

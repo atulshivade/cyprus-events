@@ -9,7 +9,7 @@ export default function Header() {
             <MapPin size={18} strokeWidth={2.5} />
           </span>
           <div className="leading-tight">
-            <div className="font-display text-lg font-bold text-cyprus-deepsea">Cyprus Happenings</div>
+            <div className="font-display text-lg font-bold text-cyprus-deepsea">Cyprus Events</div>
             <div className="text-[11px] uppercase tracking-wider text-cyprus-olive">what's on across the island</div>
           </div>
         </a>

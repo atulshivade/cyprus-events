@@ -1,7 +1,7 @@
 {
-  "name": "cyprus-happenings-server",
+  "name": "cyprus-events-server",
   "version": "1.0.0",
-  "description": "Backend API + scraper engine for Cyprus Happenings",
+  "description": "Backend API + scraper engine for Cyprus Events",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",

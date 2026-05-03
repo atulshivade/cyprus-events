@@ -1,4 +1,4 @@
-name: Deploy Cyprus Happenings to GitHub Pages
+name: Deploy Cyprus Events to GitHub Pages
 
 on:
   push:

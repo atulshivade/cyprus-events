@@ -39,7 +39,7 @@ app.use(
 app.get('/api/health', (req, res) => {
   res.json({
     status: 'ok',
-    service: 'cyprus-happenings-api',
+    service: 'cyprus-events-api',
     timestamp: new Date().toISOString(),
   });
 });
@@ -63,7 +63,7 @@ app.use(errorHandler);
     }
 
     app.listen(PORT, () => {
-      logger.info(`Cyprus Happenings API listening on port ${PORT}`);
+      logger.info(`Cyprus Events API listening on port ${PORT}`);
     });
   } catch (err) {
     logger.error('Fatal startup error', err);

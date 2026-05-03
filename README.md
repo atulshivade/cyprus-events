@@ -1,6 +1,8 @@
-# Cyprus Happenings
+# Cyprus Events
 
-> Aggregated daily, weekly and monthly events, festivals, games and unique places to visit across Cyprus — Nicosia, Limassol, Paphos, Larnaca and Ayia Napa.
+> Aggregated daily, weekly and monthly events, festivals, kids days, parks, zoos, adventures and unique places to visit across Cyprus — Nicosia, Limassol, Paphos, Larnaca and Ayia Napa.
+>
+> Live at **[cyprus-events.logicboxlab.com](https://cyprus-events.logicboxlab.com)** · A [LogicBoxLab](https://logicboxlab.com) project.
 
 A full-stack MERN-style application built with **React + Tailwind CSS** (client) and **Node.js + Express + MongoDB** (server). A built-in scraper engine (Cheerio + Puppeteer) refreshes the database every night at **02:00 Asia/Nicosia** via `node-cron`.
 
@@ -246,7 +248,7 @@ The frontend can run in two modes:
 
 ### One-time setup
 
-1. Push this repo to GitHub (e.g. `https://github.com/<user>/cyprus-happenings`).
+1. Push this repo to GitHub (e.g. `https://github.com/atulshivade/cyprus-events`).
 2. Repository → **Settings → Pages** → set **Source** to **GitHub Actions**.
 3. DNS for `logicboxlab.com`: add a `CNAME` record `cyprus-events → atulshivade.github.io`.
 4. Pages → **Custom domain**: confirm `cyprus-events.logicboxlab.com` and enable **Enforce HTTPS**.
