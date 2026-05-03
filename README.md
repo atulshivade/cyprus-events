@@ -265,4 +265,4 @@ npx serve dist             # preview locally
 
 ---
 
-Built by the **Digital COE Gen AI Team**.
+Built by **[logicboxlab.com](https://logicboxlab.com)**.
